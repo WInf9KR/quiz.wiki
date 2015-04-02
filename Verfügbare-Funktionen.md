@@ -36,12 +36,22 @@ Hier werden derzeitig verfügbare Funktionen des Programms aufgelistet.
 **Nutzen**: Der Inhalt der Datei playerList.txt wird ausgelesen und dann zurückgegeben.
 
 
+### `correct_answer(L,r,RAntwort)`
+**Quelle**: AnswerProcessors.py
+
+**Nutzen**: Mithilfe der mitgegebenen Fragenliste (`L`) und Rundennummer (`r`) wird die korrekte Antwort mit der vorgeschlagenen (`RAntwort`) abgeglichen und die Korrektheit zurückgegeben (`True` bzw. `False`).
+
+
 ### `result_answers(r,L,SL)`
 **Quelle**: AnswerProcessors.py
 
-**Nutzen**: (in Arbeit)
+**Nutzen**: Die richtige Antwort der derzeitigen mitgeteilten Runde (`r`) wird ausgegeben, wie in der angegebenen Liste (`L`) beschrieben, und die Punktezahl jedes Spielers wird aus der mitgeteilten Liste (`SL`) ausgegeben.
 
 
+### `punkte_rechnen(Quiz,o,x, pressedKey)`
+**Quelle**: AnswerProcessors.py
+
+**Nutzen**: Dem Spieler der mitgegebenen Taste (`pressedKey`) wird ein Punkt hinzugerechnet, solange die Antwort korrekt ist. Dies wird mit `correct_answer(L,r,RAntwort)` geprüft.
 
 
 
